@@ -1,6 +1,6 @@
 # An !rtp command for your stream chat
 
-[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round: 2,082,000 rounds on 26 slots. This is its chat command for Kick, Twitch and YouTube. Paste one line in your chat bot; from then on a viewer types `!rtp` and the name of a slot, and the bot answers with its RTP, its max win and, for a slot SlotAudit counted, what that count gave back. Free, no account.
+[SlotAudit](https://slotaudit.com) counts slot rounds in the studios' free demos and publishes every counted round: 2,184,000 rounds on 28 slots. This is its chat command for Kick, Twitch and YouTube. Paste one line in your chat bot; from then on a viewer types `!rtp` and the name of a slot, and the bot answers with its RTP, its max win and, for a slot SlotAudit counted, what that count gave back. Free, no account.
 
 **Copy buttons, and a box to try a slot: https://slotaudit.com/tools/chat-command**
 
